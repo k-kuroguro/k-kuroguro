@@ -1,6 +1,5 @@
 <img width="35%" align="right" alt="CoffeeTime" src="images/coffee_time.png" />
 
-- Engineering student at a university in Japan. 🎓
 - Passionate about Rust programming language. 💻
 - Author of several articles on Zenn. 📝
 - Special thanks to [@melonWaterlemon](https://twitter.com/melonWaterlemon) for the character illustration! 🎨
