@@ -30,7 +30,7 @@
 ### Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#350](https://github.com/FylerOrg/fyler.nvim/issues/350) in [FylerOrg/fyler.nvim](https://github.com/FylerOrg/fyler.nvim)
+1. 🚀 Published release [v2.2.34-kuroguro.1](https://github.com/k-kuroguro/ccstatusline/releases/tag/v2.2.34-kuroguro.1) in [k-kuroguro/ccstatusline](https://github.com/k-kuroguro/ccstatusline)
 2. ❗ Opened issue [#350](https://github.com/FylerOrg/fyler.nvim/issues/350) in [FylerOrg/fyler.nvim](https://github.com/FylerOrg/fyler.nvim)
 3. ❌ Merged PR [#3](undefined) in [k-kuroguro/dotdep](https://github.com/k-kuroguro/dotdep)
 4. 💪 Opened PR [#3](undefined) in [k-kuroguro/dotdep](https://github.com/k-kuroguro/dotdep)
